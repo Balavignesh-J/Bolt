@@ -12,6 +12,12 @@ The platform allows users to connect, share moments via posts and stories, chat 
 
 ---
 
+## Architecture Diagram
+
+![Architecture_Image](./Client/src/assets/Arch.png)
+
+---
+
 ## Live Website
 
 [Bolt App](https://bolt-bv.vercel.app/)
@@ -56,7 +62,7 @@ The platform allows users to connect, share moments via posts and stories, chat 
 | **Backend**           | Node.js, Express.js                                         |
 | **Database**          | MongoDB with Mongoose ODM                                   |
 | **Authentication**    | Clerk (`@clerk/clerk-react`, `@clerk/express`)              |
-| **AI Services**       | Groq SDK (`llama-3.1-8b-instant`)                        |
+| **AI Services**       | Groq SDK (`llama-3.1-8b-instant`)                           |
 | **Media/Uploads**     | ImageKit, Multer                                            |
 | **Background Jobs**   | Inngest, Nodemailer                                         |
 | **Icons & Utilities** | Lucide React, Axios, React Hot Toast, Moment.js             |
@@ -158,16 +164,16 @@ For the application to run successfully, both the client and server require envi
 
 ### Backend (`server/.env`)
 
-| Variable                | Description                                  |
-| ----------------------- | -------------------------------------------- |
-| `PORT`                  | The port the server runs on (default: 4000). |
-| `MONGODB_URI`           | Connection string for your MongoDB database. |
-| `CLERK_SECRET_KEY`      | Secret key for Clerk authentication.         |
-| `GROQ_API_KEY`          | API key for the Groq AI provider.            |
+| Variable                | Description                                                        |
+| ----------------------- | ------------------------------------------------------------------ |
+| `PORT`                  | The port the server runs on (default: 4000).                       |
+| `MONGODB_URI`           | Connection string for your MongoDB database.                       |
+| `CLERK_SECRET_KEY`      | Secret key for Clerk authentication.                               |
+| `GROQ_API_KEY`          | API key for the Groq AI provider.                                  |
 | `GROQ_MODEL`            | (Optional) Model ID for Groq AI (default: `llama-3.1-8b-instant`). |
-| `IMAGEKIT_PUBLIC_KEY`   | Public key for ImageKit integration.         |
-| `IMAGEKIT_PRIVATE_KEY`  | Private key for ImageKit integration.        |
-| `IMAGEKIT_URL_ENDPOINT` | Base URL endpoint for ImageKit.              |
+| `IMAGEKIT_PUBLIC_KEY`   | Public key for ImageKit integration.                               |
+| `IMAGEKIT_PRIVATE_KEY`  | Private key for ImageKit integration.                              |
+| `IMAGEKIT_URL_ENDPOINT` | Base URL endpoint for ImageKit.                                    |
 
 ### Frontend (`Client/.env`)
 
